@@ -1,0 +1,11 @@
+{
+  "name": "Hamdad Maps",
+  "short_name": "Hamdad Maps",
+  "description": "Cartographie interactive et exploration hors connexion.",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10151d",
+  "theme_color": "#111827",
+  "icons": [{ "src": "logo-placeholder.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,52 @@
+name: Release Hamdad Maps
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable/MSVC
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install JavaScript dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Generate application icons
+        run: npx tauri icon logo-placeholder.svg
+
+      - name: Verify project
+        run: npm test
+
+      - name: Build and publish installers
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: ${{ github.ref_name }}
+          releaseName: Hamdad Maps ${{ github.ref_name }}
+          releaseBody: |
+            Hamdad Maps — Télécharge ton monde. Explore-le partout. Même hors connexion.
+
+            Développé par HAKIBOU Hamdad.
+          releaseDraft: false
+          prerelease: false

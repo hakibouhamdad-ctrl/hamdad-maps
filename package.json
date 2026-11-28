@@ -1,0 +1,15 @@
+{
+  "name": "hamdad-maps",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hamdad Maps — offline-first map workspace by HAKIBOU Hamdad",
+  "scripts": {
+    "start": "node dev-server.mjs",
+    "test": "node smoke-test.mjs",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

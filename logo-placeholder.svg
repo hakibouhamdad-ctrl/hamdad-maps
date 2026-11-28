@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Hamdad Maps logo placeholder">
+  <g fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round">
+    <path d="M8 72 22 34 52 22 80 37 111 25 118 72 86 61 61 86 39 68Z"/>
+    <path d="m22 34 18 16 24-7 16 14 31-12M8 72l31-4 22 18M61 86V43M39 68l5-33M86 61l-2-29"/>
+  </g>
+  <path fill="currentColor" d="M76 8c-13 0-23 10-23 23 0 17 23 36 23 36s23-19 23-36C99 18 89 8 76 8Zm0 31a9 9 0 1 1 0-18 9 9 0 0 1 0 18Z"/>
+</svg>
