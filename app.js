@@ -97,3 +97,4 @@ window.addEventListener('online',()=>{toast('Connexion Internet détectée.');sh
 window.addEventListener('offline',()=>{toast('Hors connexion : seules les données locales restent disponibles.');shell();});
 window.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();document.querySelector('#search')?.focus();}});
 shell();
+document.querySelector('#startup-state')?.remove();
