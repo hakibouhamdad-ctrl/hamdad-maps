@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node dev-server.mjs",
     "test": "node smoke-test.mjs",
-    "tauri:dev": "tauri dev",
+    "tauri:dev": "node prepare-frontend.mjs && tauri dev",
     "tauri:build": "tauri build"
   },
   "devDependencies": {

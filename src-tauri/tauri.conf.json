@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "identifier": "com.hamdad.maps",
   "build": {
-    "frontendDist": "../",
+    "beforeBuildCommand": "node prepare-frontend.mjs",
+    "frontendDist": "../dist",
     "devUrl": "http://localhost:4173"
   },
   "app": {
