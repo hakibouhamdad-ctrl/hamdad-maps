@@ -64,3 +64,8 @@ Le smoke test vérifie le shell, le service worker, les intégrations de carte, 
 Ce dossier est une base fonctionnelle front-end et ne prétend pas fournir un installateur Windows, un globe Cesium ou un stockage PMTiles/MBTiles complet. La machine de travail ne dispose pas de Rust/Tauri. Pour activer le produit Windows complet, il faut installer Rust + Tauri 2, choisir un fournisseur de tuiles autorisant le téléchargement hors connexion, puis connecter le gestionnaire à des sources PMTiles/MBTiles et à un moteur de routage local. Aucun téléchargement massif n’est effectué depuis les serveurs publics standards d’OpenStreetMap.
 
 Les tuiles et services externes sont consultés uniquement à la demande de l’utilisateur; les licences et attributions doivent rester visibles dans toute intégration de fournisseur.
+# Déploiement web avec Vercel
+
+Hamdad Maps peut être servi comme une PWA statique. Dans Vercel, importer le dépôt GitHub puis choisir `Other`, sans commande de build et avec le répertoire de sortie `.`. Le site doit être ouvert en HTTPS pour permettre l'installation et le service worker.
+
+Après le premier chargement en ligne, le shell de l'application est mis en cache. Les cartes et autres données géographiques devront ensuite être téléchargées par l'application et stockées localement avant de pouvoir être utilisées hors connexion.
