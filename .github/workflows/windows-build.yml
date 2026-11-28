@@ -32,7 +32,7 @@ jobs:
         run: npm install --no-audit --no-fund
 
       - name: Generate application icons
-        run: npx tauri icon logo-placeholder.svg --fit contain
+        run: node generate-icon.mjs
 
       - name: Run smoke test
         run: npm test

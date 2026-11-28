@@ -27,6 +27,7 @@
   "bundle": {
     "active": true,
     "targets": ["nsis", "msi"],
+    "icon": ["icons/icon.ico"],
     "publisher": "HAKIBOU Hamdad",
     "shortDescription": "Cartographie interactive et exploration hors connexion",
     "longDescription": "Hamdad Maps — Télécharge ton monde. Explore-le partout. Même hors connexion.",
